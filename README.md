@@ -41,7 +41,7 @@ O projeto segue um pipeline clássico de análise de dados:
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/Alex5762/meu-tcc.git
+   git clone https://github.com/Alex5762/analise-dados-sgm.git
    ```
 2. Abra a pasta do projeto no VS Code ou suba os arquivos no **Google Colab**.
 3. Instale as dependências (caso rode localmente):
